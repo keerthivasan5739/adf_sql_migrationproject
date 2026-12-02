@@ -1,10 +1,6 @@
 {
 	"name": "DS_SQLSERVER_TABLE",
 	"properties": {
-		"linkedServiceName": {
-			"referenceName": "LS_SQLSERVER_TABLE",
-			"type": "LinkedServiceReference"
-		},
 		"annotations": [],
 		"type": "SqlServerTable",
 		"schema": []

@@ -1,10 +1,6 @@
 {
 	"name": "DS_SQLTABLE_PARAQUET",
 	"properties": {
-		"linkedServiceName": {
-			"referenceName": "LS_SQLTABLE_PARAQUET",
-			"type": "LinkedServiceReference"
-		},
 		"parameters": {
 			"Table_Name": {
 				"type": "string"

@@ -1,10 +1,6 @@
 {
 	"name": "DS_LOOKUP_MAX_VALUE",
 	"properties": {
-		"linkedServiceName": {
-			"referenceName": "LS_LOOKUP_MAX_VALUE",
-			"type": "LinkedServiceReference"
-		},
 		"parameters": {
 			"schemaname": {
 				"type": "string"

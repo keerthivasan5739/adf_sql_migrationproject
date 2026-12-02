@@ -39,10 +39,6 @@
 							"type": "String"
 						}
 					}
-				},
-				"linkedServiceName": {
-					"referenceName": "LS_ONPERM_SQL",
-					"type": "LinkedServiceReference"
 				}
 			}
 		],
